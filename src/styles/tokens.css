@@ -1,0 +1,58 @@
+/**
+ * DESIGN TOKENS
+ *
+ * Single source of truth for all brand colors, typography scales, and spacing.
+ * Import this file in globals.css — do not hardcode these values anywhere else.
+ *
+ * ─────────────────────────────────────────────
+ * COLOR PALETTE
+ * ─────────────────────────────────────────────
+ *
+ * Light mode:
+ *   --color-bg         Warm off-white background       #F7F5F0
+ *   --color-fg         Near-black text                 #1A1A1A
+ *   --color-fg-muted   Muted/secondary text            #6B6560
+ *   --color-accent     Warm taupe/bronze               #8B7355
+ *   --color-nav-bg     Nav glass (bg + alpha)          #F7F5F0CC
+ *
+ * Dark mode:
+ *   --color-bg         Near-black warm background      #0F0F0D
+ *   --color-fg         Warm off-white text             #E8E6E1
+ *   --color-fg-muted   Muted/secondary text            #9A9690
+ *   --color-accent     Warm gold                       #C4A882
+ *   --color-nav-bg     Nav glass (bg + alpha)          #0F0F0DCC
+ *
+ * ─────────────────────────────────────────────
+ * TYPOGRAPHY
+ * ─────────────────────────────────────────────
+ *
+ * Fonts are registered as CSS variables via next/font in src/lib/fonts.ts:
+ *   --font-inter        Body / UI text
+ *   --font-playfair     Display / headings  ← current hero font
+ *   --font-fraunces     Accent / alternate display
+ *
+ * ─────────────────────────────────────────────
+ */
+
+:root {
+  /* Background */
+  --color-bg: #F7F5F0;
+
+  /* Text */
+  --color-fg: #1A1A1A;
+  --color-fg-muted: #6B6560;
+
+  /* Accent — warm taupe/bronze */
+  --color-accent: #8B7355;
+
+  /* Nav frosted glass */
+  --color-nav-bg: #F7F5F0CC;
+}
+
+.dark {
+  --color-bg: #0F0F0D;
+  --color-fg: #E8E6E1;
+  --color-fg-muted: #9A9690;
+  --color-accent: #C4A882;
+  --color-nav-bg: #0F0F0DCC;
+}
